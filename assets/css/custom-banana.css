@@ -1,0 +1,493 @@
+/*
+  Bumiana Theme Custom CSS Override
+  Color Palette:
+    - Dark Green (Primary): #1c3f24
+    - Medium Green (Secondary): #2d663b
+    - Light Green: #449e5c
+    - Banana Yellow: #fcd116
+    - Light Cream Background: #fdfbf2
+    - Light Yellow Highlight: #fef9db
+*/
+
+/* Global Overrides */
+body {
+  background-color: #fdfbf2 !important;
+  color: #333333;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* Header & Navbar Area */
+.header-area {
+  background-color: #fdfbf2 !important;
+  box-shadow: 0px 5px 15px rgba(0, 0, 0, 0.05);
+}
+
+.header-area .main-nav .logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.header-area .main-nav .logo img {
+  width: 45px !important;
+  height: 45px !important;
+  object-fit: contain;
+}
+
+.header-area .main-nav .logo span {
+  font-size: 24px;
+  font-weight: 800;
+  color: #1c3f24;
+  letter-spacing: 0.5px;
+}
+
+.header-area .main-nav .nav li a {
+  color: #555555 !important;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.header-area .main-nav .nav li a:hover,
+.header-area .main-nav .nav li a.active {
+  color: #2d663b !important;
+}
+
+/* Special Button style for Tentang Kami */
+.header-area .main-nav .nav li.btn-tentang-kami a {
+  background-color: #1c3f24 !important;
+  color: #ffffff !important;
+  padding: 10px 20px !important;
+  border-radius: 20px !important;
+  font-weight: 600 !important;
+  line-height: 20px !important;
+  margin-top: 10px !important;
+  transition: all 0.3s ease !important;
+}
+
+.header-area .main-nav .nav li.btn-tentang-kami a:hover {
+  background-color: #2d663b !important;
+  color: #ffffff !important;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 10px rgba(45, 102, 59, 0.3);
+}
+
+/* Hero Banner with Curve */
+.main-banner {
+  background-image: linear-gradient(rgba(26, 59, 34, 0.65), rgba(26, 59, 34, 0.65)), url(../images/banana_hero.jpg) !important;
+  background-size: cover !important;
+  background-position: center center !important;
+  padding: 220px 0px 180px 0px !important;
+  clip-path: ellipse(150% 100% at 50% 0%);
+  position: relative;
+}
+
+.main-banner::before,
+.main-banner::after {
+  display: none !important; /* Hide old template decorations */
+}
+
+.main-banner .header-text h6 {
+  color: #fcd116 !important;
+  font-weight: 600;
+  letter-spacing: 2px;
+  font-size: 16px !important;
+}
+
+.main-banner .header-text h2 {
+  color: #ffffff !important;
+  font-size: 48px !important;
+  line-height: 1.25 !important;
+  font-weight: 800 !important;
+  margin-bottom: 20px;
+}
+
+.main-banner .header-text h2 em {
+  color: #fcd116 !important;
+  font-style: normal;
+}
+
+.main-banner .header-text h2 span {
+  color: #ffffff !important;
+}
+
+.main-banner .header-text p {
+  color: rgba(255, 255, 255, 0.9) !important;
+  font-size: 18px;
+  max-width: 600px;
+  margin-bottom: 30px !important;
+  line-height: 1.6;
+}
+
+.main-banner .main-green-button a {
+  background-color: #2d663b;
+  color: #ffffff;
+  padding: 12px 30px;
+  border-radius: 25px;
+  font-weight: 600;
+  display: inline-block;
+  transition: all 0.3s ease;
+  border: 2px solid transparent;
+}
+
+.main-banner .main-green-button a:hover {
+  background-color: transparent;
+  border-color: #ffffff;
+  color: #ffffff;
+  transform: translateY(-2px);
+}
+
+/* Sections Global Styling */
+.section {
+  padding-top: 100px !important;
+  padding-bottom: 80px !important;
+}
+
+.section-heading h2 {
+  color: #1c3f24 !important;
+  font-weight: 800 !important;
+  position: relative;
+  margin-bottom: 15px;
+}
+
+.section-heading h2 em {
+  font-style: normal;
+  color: #2d663b !important;
+}
+
+.section-heading h2 span {
+  color: #1c3f24 !important;
+}
+
+.section-heading p {
+  color: #666666;
+  font-size: 16px;
+}
+
+/* Research Results Section (Hasil Penelitian) */
+.research-cards {
+  margin-top: 40px;
+}
+
+.research-card {
+  background: #ffffff;
+  border: 1px solid rgba(220, 215, 190, 0.5);
+  border-radius: 16px;
+  padding: 24px;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  box-shadow: 0 8px 24px rgba(28, 63, 36, 0.04);
+  transition: all 0.3s ease;
+  height: 100%;
+}
+
+.research-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 30px rgba(28, 63, 36, 0.08);
+  border-color: rgba(252, 209, 22, 0.5);
+}
+
+.research-card .card-icon-container {
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.research-card:nth-child(1) .card-icon-container {
+  background-color: #e2f0d9;
+}
+
+.research-card:nth-child(2) .card-icon-container {
+  background-color: #fef9db;
+}
+
+.research-card:nth-child(3) .card-icon-container {
+  background-color: #fef4e8;
+}
+
+.research-card .card-icon-container i,
+.research-card .card-icon-container img {
+  width: 40px;
+  height: 40px;
+  object-fit: contain;
+  font-size: 32px;
+  color: #2d663b;
+}
+
+.research-card .card-content h5 {
+  font-size: 18px;
+  font-weight: 700;
+  color: #1c3f24;
+  margin-bottom: 8px;
+}
+
+.research-card .card-content p {
+  font-size: 13px;
+  color: #666666;
+  line-height: 1.5;
+  margin: 0;
+}
+
+/* Gallery Section (Galeri) */
+.gallery-container {
+  margin-top: 40px;
+}
+
+.gallery-card {
+  background: #ffffff;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.04);
+  transition: all 0.3s ease;
+  margin-bottom: 30px;
+}
+
+.gallery-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.08);
+}
+
+.gallery-card .img-wrapper {
+  width: 100%;
+  height: 220px;
+  overflow: hidden;
+  position: relative;
+}
+
+.gallery-card .img-wrapper img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.gallery-card:hover .img-wrapper img {
+  transform: scale(1.08);
+}
+
+.gallery-card .label-badge {
+  padding: 12px;
+  text-align: center;
+  font-weight: 700;
+  font-size: 16px;
+  color: #ffffff;
+}
+
+.gallery-card .label-mentah {
+  background-color: #449e5c;
+}
+
+.gallery-card .label-busuk {
+  background-color: #70543e;
+}
+
+.gallery-card .label-matang {
+  background-color: #fcd116;
+  color: #1c3f24;
+}
+
+.gallery-card .label-prediksi {
+  background-color: #1c3f24;
+}
+
+/* Technology / Flowchart Section */
+.tech-left-image {
+  background: #ffffff;
+  padding: 20px;
+  border-radius: 16px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.03);
+  text-align: center;
+}
+
+.tech-left-image img {
+  max-width: 100%;
+  border-radius: 8px;
+}
+
+.tech-fact-item {
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 24px;
+  margin-bottom: 20px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.02);
+  border-left: 5px solid #2d663b;
+  transition: all 0.3s ease;
+}
+
+.tech-fact-item:hover {
+  transform: translateX(5px);
+  box-shadow: 0 8px 22px rgba(45, 102, 59, 0.08);
+}
+
+.tech-fact-item .count-title {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 18px;
+  font-weight: 700;
+  color: #1c3f24;
+}
+
+.tech-fact-item .count-title img {
+  width: 40px;
+  height: 40px;
+  object-fit: contain;
+}
+
+.tech-fact-item h6 {
+  font-size: 14px;
+  color: #449e5c;
+  margin: 8px 0;
+  font-weight: 600;
+}
+
+.tech-fact-item p {
+  font-size: 13px;
+  color: #666666;
+  margin: 0;
+  line-height: 1.6;
+}
+
+/* Team Section (Biodata) */
+.team-item {
+  background: #ffffff;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.04);
+  margin-bottom: 30px;
+}
+
+.team-item .thumb {
+  position: relative;
+  overflow: hidden;
+  height: 320px;
+}
+
+.team-item .thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.team-item .hover-effect {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  background: linear-gradient(transparent, rgba(28, 63, 36, 0.95));
+  padding: 30px 20px 20px 20px;
+  color: #ffffff;
+}
+
+.team-item .hover-effect h4 {
+  font-size: 20px;
+  font-weight: 700;
+  color: #ffffff;
+  margin-bottom: 5px;
+}
+
+.team-item .hover-effect span {
+  font-size: 14px;
+  color: #fcd116;
+}
+
+/* Upload & Detection Section */
+.contact-us {
+  background-color: #fef9db !important;
+  border-radius: 24px;
+  padding: 60px 40px !important;
+  margin-top: 60px;
+  margin-bottom: 60px;
+}
+
+.contact-us::before,
+.contact-us::after {
+  display: none !important;
+}
+
+.contact-us .section-heading h2 {
+  font-size: 32px !important;
+  margin-bottom: 25px !important;
+}
+
+.contact-us form {
+  background: #ffffff;
+  padding: 30px;
+  border-radius: 16px;
+  box-shadow: 0 8px 24px rgba(28, 63, 36, 0.06);
+}
+
+.contact-us fieldset {
+  font-weight: 600;
+  color: #1c3f24;
+  margin-bottom: 20px;
+}
+
+.contact-us input[type="file"] {
+  width: 100%;
+  padding: 12px;
+  border: 2px dashed #2d663b;
+  border-radius: 10px;
+  background-color: #fdfbf2;
+  cursor: pointer;
+  margin-top: 10px;
+  font-family: inherit;
+  transition: all 0.3s ease;
+}
+
+.contact-us input[type="file"]:hover {
+  background-color: #eef7ee;
+  border-color: #449e5c;
+}
+
+.contact-us .main-button {
+  background-color: #2d663b !important;
+  color: #ffffff !important;
+  border: none !important;
+  padding: 12px 30px !important;
+  border-radius: 25px !important;
+  font-weight: 700 !important;
+  width: 100%;
+  transition: all 0.3s ease !important;
+  cursor: pointer;
+}
+
+.contact-us .main-button:hover {
+  background-color: #1c3f24 !important;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(28, 63, 36, 0.2);
+}
+
+#status {
+  font-weight: 700;
+  margin-bottom: 15px;
+}
+
+#hasil {
+  background: #ffffff;
+  padding: 25px;
+  border-radius: 16px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.04);
+  border: 1px solid rgba(220, 215, 190, 0.4);
+}
+
+/* Footer Section */
+footer {
+  background-color: #1c3f24 !important;
+  padding: 30px 0 !important;
+  color: #ffffff;
+  font-size: 14px;
+}
+
+footer .copyright p {
+  color: rgba(255, 255, 255, 0.7) !important;
+  margin: 0;
+}
+
+footer .copyright p a {
+  color: #fcd116 !important;
+}

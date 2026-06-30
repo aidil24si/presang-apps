@@ -1,0 +1,868 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, shrink-to-fit=no"
+    />
+    <meta
+      name="description"
+      content="Deteksi Kematangan Buah Pisang dengan CNN-Transformer - Bumiana"
+    />
+    <meta name="author" content="Kelompok Pisang" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;500;600;700;800;900&display=swap"
+      rel="stylesheet"
+    />
+
+    <title>Bumiana - Deteksi Kematangan Buah Pisang</title>
+
+    <!-- Bootstrap core CSS -->
+    <link href="vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet" />
+
+    <!-- Additional CSS Files -->
+    <link rel="stylesheet" href="assets/css/fontawesome.css" />
+    <link rel="stylesheet" href="assets/css/templatemo-onix-digital.css" />
+    <link rel="stylesheet" href="assets/css/animated.css" />
+    <link rel="stylesheet" href="assets/css/owl.css" />
+
+    <!-- Custom Banana Theme Override -->
+    <link rel="stylesheet" href="assets/css/custom-banana.css" />
+  </head>
+
+  <body>
+    <!-- ***** Preloader Start ***** -->
+    <div id="js-preloader" class="js-preloader">
+      <div class="preloader-inner">
+        <span class="dot"></span>
+        <div class="dots">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+      </div>
+    </div>
+    <!-- ***** Preloader End ***** -->
+
+    <!-- ***** Header Area Start ***** -->
+    <header
+      class="header-area header-sticky wow slideInDown"
+      data-wow-duration="0.75s"
+      data-wow-delay="0s"
+    >
+      <div class="container">
+        <div class="row">
+          <div class="col-12">
+            <nav class="main-nav">
+              <!-- ***** Logo Start ***** -->
+              <a href="index.html" class="logo">
+                <img src="assets/images/bumiana_logo.jpg" alt="Bumiana Logo" />
+                <span>Bumiana</span>
+              </a>
+              <!-- ***** Logo End ***** -->
+
+              <!-- ***** Menu Start ***** -->
+              <ul class="nav">
+                <li class="scroll-to-section">
+                  <a href="#top" class="active">Beranda</a>
+                </li>
+                <li class="scroll-to-section">
+                  <a href="#hasil-penelitian">Hasil Penelitian</a>
+                </li>
+                <li class="scroll-to-section"><a href="#galeri">Galeri</a></li>
+                <li class="scroll-to-section">
+                  <a href="#teknologi">Teknologi</a>
+                </li>
+                <li class="scroll-to-section">
+                  <a href="#data-kriteria">Kriteria Data</a>
+                </li>
+                <li class="scroll-to-section">
+                  <a href="#contact">Proses Data</a>
+                </li>
+                <li class="scroll-to-section btn-tentang-kami">
+                  <a href="#tentang-kami">Tentang Kami</a>
+                </li>
+              </ul>
+              <a class="menu-trigger">
+                <span>Menu</span>
+              </a>
+              <!-- ***** Menu End ***** -->
+            </nav>
+          </div>
+        </div>
+      </div>
+    </header>
+    <!-- ***** Header Area End ***** -->
+
+    <!-- ***** Hero Banner Start ***** -->
+    <div class="main-banner" id="top">
+      <div class="container">
+        <div class="row">
+          <div class="col-lg-8 align-self-center">
+            <div class="item header-text">
+              <h6>Selamat Datang di Bumiana</h6>
+              <h2>
+                Deteksi Kematangan Buah Pisang<br />dengan
+                <em>CNN-Transformer</em>
+              </h2>
+              <p>
+                Kerangka Hybrid CNN-Transformer untuk analisis tingkat
+                kematangan pisang dari citra kulit buah secara real-time.
+              </p>
+              <div class="main-green-button">
+                <a href="#hasil-penelitian">Pelajari Selengkapnya</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- ***** Hero Banner End ***** -->
+
+    <!-- ***** Hasil Penelitian Start ***** -->
+    <div id="hasil-penelitian" class="section">
+      <div class="container">
+        <div class="row">
+          <div class="col-lg-8 offset-lg-2 text-center">
+            <div class="section-heading">
+              <h2>Hasil <em>Penelitian</em> Kami</h2>
+              <p>
+                Model cerdas kami dalam mendeteksi tingkat kematangan pisang
+                dengan akurasi dan presisi optimal.
+              </p>
+            </div>
+          </div>
+        </div>
+        <div class="row research-cards">
+          <div class="col-lg-4 col-md-6 mb-4">
+            <div class="research-card">
+              <div class="card-icon-container">
+                <i class="fa fa-shield"></i>
+              </div>
+              <div class="card-content">
+                <h5>Akurasi Tinggi</h5>
+                <p>
+                  Deteksi kematangan pisang dengan akurasi tinggi hingga 99%
+                  menggunakan arsitektur deep learning.
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-4 col-md-6 mb-4">
+            <div class="research-card">
+              <div class="card-icon-container">
+                <img src="assets/images/bumiana_logo.jpg" alt="Banana Icon" />
+              </div>
+              <div class="card-content">
+                <h5>Klasifikasi Matang</h5>
+                <p>
+                  Identifikasi pisang mentah, busuk (overripe), dan matang
+                  secara otomatis.
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-4 col-md-6 mb-4">
+            <div class="research-card">
+              <div class="card-icon-container">
+                <i class="fa fa-check-square"></i>
+              </div>
+              <div class="card-content">
+                <h5>Contoh Prediksi</h5>
+                <p>
+                  Hasil deteksi gambar pisang yang disesuaikan berdasarkan
+                  kondisi visual tingkat kematangan kulit.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- ***** Hasil Penelitian End ***** -->
+
+    <!-- ***** Galeri Deteksi Kematangan Start ***** -->
+    <div id="galeri" class="section">
+      <div class="container">
+        <div class="row">
+          <div class="col-lg-8 offset-lg-2 text-center">
+            <div class="section-heading">
+              <h2>Galeri <em>Deteksi</em> Kematangan</h2>
+              <p>
+                Contoh visual klasifikasi tingkat kematangan pisang yang kami
+                teliti.
+              </p>
+            </div>
+          </div>
+        </div>
+        <div class="row gallery-container">
+          <div class="col-lg-3 col-md-6">
+            <div class="gallery-card">
+              <div class="img-wrapper">
+                <img
+                  src="assets/images/banana_mentah.jpg"
+                  alt="Pisang Mentah"
+                />
+              </div>
+              <div class="label-badge label-mentah">Mentah</div>
+            </div>
+          </div>
+          <div class="col-lg-3 col-md-6">
+            <div class="gallery-card">
+              <div class="img-wrapper">
+                <img src="assets/images/banana_busuk.jpg" alt="Pisang Busuk" />
+              </div>
+              <div class="label-badge label-busuk">Busuk</div>
+            </div>
+          </div>
+          <div class="col-lg-3 col-md-6">
+            <div class="gallery-card">
+              <div class="img-wrapper">
+                <img
+                  src="assets/images/banana_matang.jpg"
+                  alt="Pisang Matang"
+                />
+              </div>
+              <div class="label-badge label-matang">Matang</div>
+            </div>
+          </div>
+          <div class="col-lg-3 col-md-6">
+            <div class="gallery-card">
+              <div class="img-wrapper">
+                <img
+                  src="assets/images/banana_prediction_ui.jpg"
+                  alt="Hasil Prediksi"
+                />
+              </div>
+              <div class="label-badge label-prediksi">Hasil Prediksi</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- ***** Galeri Deteksi Kematangan End ***** -->
+
+    <!-- ***** Arsitektur & Teknologi Start ***** -->
+    <div id="teknologi" class="section">
+      <div class="container">
+        <div class="row">
+          <div class="col-lg-8 offset-lg-2 text-center">
+            <div class="section-heading">
+              <h2>Teknologi &amp; <em>Flowchart</em> Arsitektur</h2>
+              <p>
+                Alur kerja pengembangan sistem deteksi kematangan pisang
+                menggunakan model hybrid CNN-Transformer.
+              </p>
+            </div>
+          </div>
+        </div>
+        <div class="row mt-4">
+          <div class="col-lg-5 align-self-center">
+            <div class="tech-left-image">
+              <img
+                src="assets/images/flowchart2.png"
+                alt="Flowchart Arsitektur"
+              />
+            </div>
+          </div>
+          <div class="col-lg-7">
+            <div class="tech-fact-item">
+              <div class="count-title">
+                <span>Mengumpulkan Data</span>
+                <img src="assets/images/service-icon-03.png" alt="Icon Data" />
+              </div>
+              <h6>02 - 09 Juni 2026</h6>
+              <p>
+                Menentukan 3 label kelas pisang (mentah, matang, dan busuk).
+                Mengumpulkan ribuan data gambar pisang dalam berbagai variasi
+                pencahayaan dan latar belakang sebagai dataset penelitian.
+              </p>
+            </div>
+            <div class="tech-fact-item">
+              <div class="count-title">
+                <span>Training &amp; Testing</span>
+                <img src="assets/images/service-icon-04.png" alt="Icon Model" />
+              </div>
+              <h6>16 Juni 2026</h6>
+              <p>
+                Melatih model cerdas hybrid CNN-Transformer. Gambar dipisah
+                menjadi data training (80%) dan data testing (20%), dievaluasi
+                akurasinya, lalu diekspor menjadi model berformat H5.
+              </p>
+            </div>
+            <div class="tech-fact-item">
+              <div class="count-title">
+                <span>Back End Development</span>
+                <img
+                  src="assets/images/service-icon-01.png"
+                  alt="Icon Backend"
+                />
+              </div>
+              <h6>23 Juni 2026</h6>
+              <p>
+                Mengintegrasikan model H5 dengan web server Python. Layanan ini
+                bertindak sebagai API server prediksi gambar secara cepat dan
+                aman.
+              </p>
+            </div>
+            <div class="tech-fact-item">
+              <div class="count-title">
+                <span>Front End Development</span>
+                <img
+                  src="assets/images/service-icon-02.png"
+                  alt="Icon Frontend"
+                />
+              </div>
+              <h6>30 Juni 2026</h6>
+              <p>
+                Merancang UI interaktif modern berbasis web menggunakan HTML,
+                Bootstrap, dan custom CSS bertema hijau-kuning Bumiana.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- ***** Arsitektur & Teknologi End ***** -->
+
+    <!-- ***** Kriteria Data Kematangan Start ***** -->
+    <div id="data-kriteria" class="section">
+      <div class="container">
+        <div class="row">
+          <div class="col-lg-8 offset-lg-2 text-center">
+            <div class="section-heading">
+              <h2>Kriteria <em>Kematangan</em> Pisang</h2>
+              <p>
+                Karakteristik visual dan nutrisi pada masing-masing fase tingkat
+                kematangan pisang.
+              </p>
+            </div>
+          </div>
+        </div>
+        <div class="row mt-4">
+          <div class="col-lg-4 mb-4">
+            <div
+              class="gallery-card p-4 text-center"
+              style="
+                background: #ffffff;
+                border-radius: 16px;
+                border: 1px solid rgba(68, 158, 92, 0.2);
+                height: 100%;
+              "
+            >
+              <h4 class="mb-3" style="color: #449e5c; font-weight: 700">
+                Pisang Mentah
+              </h4>
+              <img
+                src="assets/images/banana_mentah.jpg"
+                alt="Mentah"
+                class="img-fluid rounded mb-3"
+                style="height: 180px; object-fit: cover; width: 100%"
+              />
+              <ul
+                style="
+                  text-align: left;
+                  list-style-type: none;
+                  padding: 0;
+                  line-height: 1.8;
+                  font-size: 13px;
+                  color: #555;
+                "
+              >
+                <li>
+                  <i
+                    class="fa fa-circle"
+                    style="
+                      color: #449e5c;
+                      font-size: 8px;
+                      margin-right: 8px;
+                      vertical-align: middle;
+                    "
+                  ></i>
+                  Kulit hijau pekat &amp; keras
+                </li>
+                <li>
+                  <i
+                    class="fa fa-circle"
+                    style="
+                      color: #449e5c;
+                      font-size: 8px;
+                      margin-right: 8px;
+                      vertical-align: middle;
+                    "
+                  ></i>
+                  Belum dapat langsung dikonsumsi segar
+                </li>
+                <li>
+                  <i
+                    class="fa fa-circle"
+                    style="
+                      color: #449e5c;
+                      font-size: 8px;
+                      margin-right: 8px;
+                      vertical-align: middle;
+                    "
+                  ></i>
+                  Mengandung kadar pati resisten yang tinggi
+                </li>
+                <li>
+                  <i
+                    class="fa fa-circle"
+                    style="
+                      color: #449e5c;
+                      font-size: 8px;
+                      margin-right: 8px;
+                      vertical-align: middle;
+                    "
+                  ></i>
+                  Sangat rendah gula &amp; baik untuk diet
+                </li>
+                <li>
+                  <i
+                    class="fa fa-circle"
+                    style="
+                      color: #449e5c;
+                      font-size: 8px;
+                      margin-right: 8px;
+                      vertical-align: middle;
+                    "
+                  ></i>
+                  Rasa dominan asam, kesat, dan sepat
+                </li>
+              </ul>
+            </div>
+          </div>
+          <div class="col-lg-4 mb-4">
+            <div
+              class="gallery-card p-4 text-center"
+              style="
+                background: #ffffff;
+                border-radius: 16px;
+                border: 1px solid rgba(252, 209, 22, 0.4);
+                height: 100%;
+              "
+            >
+              <h4 class="mb-3" style="color: #fcd116; font-weight: 700">
+                Pisang Matang
+              </h4>
+              <img
+                src="assets/images/banana_matang.jpg"
+                alt="Matang"
+                class="img-fluid rounded mb-3"
+                style="height: 180px; object-fit: cover; width: 100%"
+              />
+              <ul
+                style="
+                  text-align: left;
+                  list-style-type: none;
+                  padding: 0;
+                  line-height: 1.8;
+                  font-size: 13px;
+                  color: #555;
+                "
+              >
+                <li>
+                  <i
+                    class="fa fa-circle"
+                    style="
+                      color: #fcd116;
+                      font-size: 8px;
+                      margin-right: 8px;
+                      vertical-align: middle;
+                    "
+                  ></i>
+                  Kulit kuning cerah merata
+                </li>
+                <li>
+                  <i
+                    class="fa fa-circle"
+                    style="
+                      color: #fcd116;
+                      font-size: 8px;
+                      margin-right: 8px;
+                      vertical-align: middle;
+                    "
+                  ></i>
+                  Tekstur daging buah lembut
+                </li>
+                <li>
+                  <i
+                    class="fa fa-circle"
+                    style="
+                      color: #fcd116;
+                      font-size: 8px;
+                      margin-right: 8px;
+                      vertical-align: middle;
+                    "
+                  ></i>
+                  Rasa manis manis legit &amp; beraroma wangi
+                </li>
+                <li>
+                  <i
+                    class="fa fa-circle"
+                    style="
+                      color: #fcd116;
+                      font-size: 8px;
+                      margin-right: 8px;
+                      vertical-align: middle;
+                    "
+                  ></i>
+                  Kaya nutrisi potasium &amp; Vitamin B6
+                </li>
+                <li>
+                  <i
+                    class="fa fa-circle"
+                    style="
+                      color: #fcd116;
+                      font-size: 8px;
+                      margin-right: 8px;
+                      vertical-align: middle;
+                    "
+                  ></i>
+                  Sangat mudah dicerna tubuh
+                </li>
+              </ul>
+            </div>
+          </div>
+          <div class="col-lg-4 mb-4">
+            <div
+              class="gallery-card p-4 text-center"
+              style="
+                background: #ffffff;
+                border-radius: 16px;
+                border: 1px solid rgba(112, 84, 62, 0.2);
+                height: 100%;
+              "
+            >
+              <h4 class="mb-3" style="color: #70543e; font-weight: 700">
+                Pisang Busuk
+              </h4>
+              <img
+                src="assets/images/banana_busuk.jpg"
+                alt="Busuk"
+                class="img-fluid rounded mb-3"
+                style="height: 180px; object-fit: cover; width: 100%"
+              />
+              <ul
+                style="
+                  text-align: left;
+                  list-style-type: none;
+                  padding: 0;
+                  line-height: 1.8;
+                  font-size: 13px;
+                  color: #555;
+                "
+              >
+                <li>
+                  <i
+                    class="fa fa-circle"
+                    style="
+                      color: #70543e;
+                      font-size: 8px;
+                      margin-right: 8px;
+                      vertical-align: middle;
+                    "
+                  ></i>
+                  Kulit keriput &amp; bintik hitam lebam dominan
+                </li>
+                <li>
+                  <i
+                    class="fa fa-circle"
+                    style="
+                      color: #70543e;
+                      font-size: 8px;
+                      margin-right: 8px;
+                      vertical-align: middle;
+                    "
+                  ></i>
+                  Tekstur sangat lembek dan berair
+                </li>
+                <li>
+                  <i
+                    class="fa fa-circle"
+                    style="
+                      color: #70543e;
+                      font-size: 8px;
+                      margin-right: 8px;
+                      vertical-align: middle;
+                    "
+                  ></i>
+                  Mengeluarkan aroma fermentasi alkoholik
+                </li>
+                <li>
+                  <i
+                    class="fa fa-circle"
+                    style="
+                      color: #70543e;
+                      font-size: 8px;
+                      margin-right: 8px;
+                      vertical-align: middle;
+                    "
+                  ></i>
+                  Rentan ditumbuhi jamur dan bakteri
+                </li>
+                <li>
+                  <i
+                    class="fa fa-circle"
+                    style="
+                      color: #70543e;
+                      font-size: 8px;
+                      margin-right: 8px;
+                      vertical-align: middle;
+                    "
+                  ></i>
+                  Tidak layak dikonsumsi segar secara langsung
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- ***** Kriteria Data Kematangan End ***** -->
+
+    <!-- ***** Proses Deteksi Pisang (Upload) Start ***** -->
+    <div id="contact" class="contact-us section">
+      <div class="container">
+        <div class="row">
+          <div class="col-lg-7">
+            <div class="section-heading">
+              <h2>
+                Silakan <em>Upload File</em> untuk <span>Proses Data</span>
+              </h2>
+              <form
+                id="uploadForm"
+                name="file"
+                enctype="multipart/form-data"
+                method="POST"
+              >
+                <div class="row">
+                  <div class="col-lg-12">
+                    <fieldset>
+                      Unggah foto pisang di sini!
+                      <br /><br />
+                      <input
+                        type="file"
+                        name="file"
+                        id="file"
+                        accept="image/*"
+                        required
+                      />
+                    </fieldset>
+                  </div>
+                  <div class="col-lg-12">
+                    <fieldset>
+                      <button
+                        type="submit"
+                        id="uploadButton"
+                        class="main-button"
+                      >
+                        Upload &amp; Klasifikasi
+                      </button>
+                    </fieldset>
+                  </div>
+                </div>
+              </form>
+            </div>
+          </div>
+          <div class="col-lg-5 align-self-center mt-4 mt-lg-0">
+            <p id="status" style="color: #1c3f24"></p>
+            <div id="hasil" style="display: none">
+              <!-- Prediction response goes here -->
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- ***** Proses Deteksi Pisang (Upload) End ***** -->
+
+    <!-- ***** Tentang Kami (Biodata) Start ***** -->
+    <div id="tentang-kami" class="section">
+      <div class="container">
+        <div class="row">
+          <div class="col-lg-8 offset-lg-2 text-center">
+            <div class="section-heading">
+              <h2>Tentang <em>Kami</em></h2>
+              <p>
+                Proyek deteksi kematangan pisang Bumiana ini dikembangkan oleh
+                Kelompok Apel (Mickel &amp; Fauzan).
+              </p>
+            </div>
+          </div>
+        </div>
+        <div class="row mt-5 justify-content-center">
+          <div class="col-lg-4 col-md-6 mb-4">
+            <div class="team-item">
+              <div class="thumb">
+                <img
+                  src="assets/images/Eve.jpeg"
+                  alt="Eveline Cantika Gabriela"
+                />
+                <div class="hover-effect">
+                  <div class="inner-content">
+                    <h4>Eveline Cantika Gabriela</h4>
+                    <span>NIM: 2457301041</span><br />
+                    <span><strong>Back End Developer</strong></span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-4 col-md-6 mb-4">
+            <div class="team-item">
+              <div class="thumb">
+                <img
+                  src="assets/images/Aidil Ikhsan Rezki Idris.png"
+                  alt="Aidil Ikhsan Rezki Idris"
+                />
+                <div class="hover-effect">
+                  <div class="inner-content">
+                    <h4>Aidil Ikhsan Rezki Idris</h4>
+                    <span>NIM: 2457301006</span><br />
+                    <span><strong>Front End Developer</strong></span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- ***** Tentang Kami (Biodata) End ***** -->
+
+    <!-- ***** Footer Start ***** -->
+    <footer>
+      <div class="container">
+        <div class="col-lg-12">
+          <div class="copyright text-center">
+            <p>
+              Copyright &copy; 2026 <a href="#">Bumiana</a>. Praktikum
+              Penambangan Data - Kelompok Apel.
+            </p>
+          </div>
+        </div>
+      </div>
+    </footer>
+    <!-- ***** Footer End ***** -->
+
+    <!-- Scripts -->
+    <script src="vendor/jquery/jquery.min.js"></script>
+    <script src="vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/js/owl-carousel.js"></script>
+    <script src="assets/js/animation.js"></script>
+    <script src="assets/js/imagesloaded.js"></script>
+    <script src="assets/js/custom.js"></script>
+
+    <script>
+      $(document).ready(function () {
+        "use strict";
+
+        $("#uploadForm").on("submit", function (event) {
+          event.stopPropagation();
+          event.preventDefault();
+
+          var fileInput = $('input[id="file"]')[0];
+          if (fileInput.files.length === 0) {
+            alert("Pilih file gambar terlebih dahulu!");
+            return;
+          }
+
+          var data = new FormData();
+          data.append("file", fileInput.files[0]);
+
+          $("#status").html(
+            '<div style="text-align:left; color: #2d663b;">Mengunggah dan menganalisis citra kulit buah...</div>',
+          );
+          $("#hasil").hide();
+
+          $.ajax({
+            url: "https://rippling-roman-aloft.ngrok-free.dev/predict",
+            type: "POST",
+            data: data,
+            cache: false,
+            dataType: "json",
+            processData: false,
+            contentType: false,
+            timeout: 0,
+            mimeType: "multipart/form-data",
+            success: function (json) {
+              console.log(json);
+
+              if (json.success === true) {
+                $("#status").html(
+                  '<div style="text-align:left; color: #449e5c; font-weight:700;"><i class="fa fa-check-circle"></i> File berhasil diproses!</div>',
+                );
+              } else {
+                $("#status").html(
+                  '<div style="text-align:left; color: #70543e; font-weight:700;"><i class="fa fa-exclamation-triangle"></i> File gagal diproses oleh server!</div>',
+                );
+              }
+
+              $("#hasil").show();
+
+              // Label mapping (1 = Matang, 2 = Mentah, 3/other = Busuk)
+              if (json.label == 1) {
+                $("#hasil").html(
+                  '<div style="color:#1c3f24; text-align:justify;">' +
+                    '<b><i class="fa fa-info-circle"></i> Hasil Prediksi: Pisang Matang</b><br><br>' +
+                    '<img src="assets/images/banana_matang.jpg" style="width: 120px; border-radius: 8px; margin-bottom: 15px;" alt="Pisang Matang">' +
+                    '<p style="font-size: 13px; font-weight: 600;">[Kondisi: Siap dikonsumsi langsung / diolah]</p>' +
+                    "<br><b>Manfaat:</b>" +
+                    '<ul style="font-size: 12px; margin-left: 15px; list-style-type: square;">' +
+                    "<li>Kaya serat &amp; kalium yang baik bagi kesehatan kardiovaskular.</li>" +
+                    "<li>Sumber energi instan dengan pencernaan yang sangat mudah.</li>" +
+                    "<li>Mengandung Dopamin &amp; Serotonin untuk membantu memperbaiki suasana hati.</li>" +
+                    "</ul>" +
+                    "<br><b>Tips Memilih &amp; Menyimpan:</b>" +
+                    '<ul style="font-size: 12px; margin-left: 15px; list-style-type: circle;">' +
+                    "<li>Pilih pisang yang kulitnya kuning cerah merata.</li>" +
+                    "<li>Simpan di suhu ruang dengan digantung agar tidak mudah lebam.</li>" +
+                    "</ul>" +
+                    "</div>",
+                );
+              } else if (json.label == 2) {
+                $("#hasil").html(
+                  '<div style="color:#1c3f24; text-align:justify;">' +
+                    '<b><i class="fa fa-info-circle"></i> Hasil Prediksi: Pisang Mentah</b><br><br>' +
+                    '<img src="assets/images/banana_mentah.jpg" style="width: 120px; border-radius: 8px; margin-bottom: 15px;" alt="Pisang Mentah">' +
+                    '<p style="font-size: 13px; font-weight: 600;">[Kondisi: Belum dapat dikonsumsi langsung]</p>' +
+                    "<br><b>Karakteristik &amp; Manfaat:</b>" +
+                    '<p style="font-size: 12px;">Pisang mentah memiliki kandungan pati resisten tinggi (resistant starch) yang bertindak sebagai prebiotik untuk mendukung bakteri usus baik, menjaga gula darah agar tetap stabil, dan sangat cocok untuk diet rendah gula.</p>' +
+                    "<br><b>Tips Pematangan:</b>" +
+                    '<ul style="font-size: 12px; margin-left: 15px; list-style-type: circle;">' +
+                    "<li>Masukkan ke dalam kantong kertas bersama buah apel/tomat untuk mempercepat proses pematangan alami.</li>" +
+                    "<li>Jangan langsung disimpan di kulkas karena hawa dingin memblokir aktivitas enzim pematangan secara permanen.</li>" +
+                    "</ul>" +
+                    "</div>",
+                );
+              } else {
+                $("#hasil").html(
+                  '<div style="color:#1c3f24; text-align:justify;">' +
+                    '<b><i class="fa fa-info-circle"></i> Hasil Prediksi: Pisang Busuk / Overripe</b><br><br>' +
+                    '<img src="assets/images/banana_busuk.jpg" style="width: 120px; border-radius: 8px; margin-bottom: 15px;" alt="Pisang Busuk">' +
+                    '<p style="font-size: 13px; font-weight: 600;">[Kondisi: Tidak layak dikonsumsi segar]</p>' +
+                    "<br><b>Keterangan:</b>" +
+                    '<p style="font-size: 12px;">Kulit buah dipenuhi bintik/lebam hitam dengan tekstur daging yang sangat lembek dan aroma asam tajam. Kulit pisang yang telah lewat matang mudah menyerap kelembapan sehingga memicu kontaminasi bakteri atau jamur.</p>' +
+                    "<br><b>Tips Pemanfaatan:</b>" +
+                    '<ul style="font-size: 12px; margin-left: 15px; list-style-type: circle;">' +
+                    "<li>Kupas kulitnya, lalu bekukan buah di freezer untuk dijadikan campuran smoothies atau bahan adonan banana bread.</li>" +
+                    "<li>Pisahkan dari buah/sayur lainnya karena gas etilen yang tinggi mempercepat pembusukan produk segar di sekitarnya.</li>" +
+                    "</ul>" +
+                    "</div>",
+                );
+              }
+            },
+            error: function (jqXHR, textStatus, errorThrown) {
+              console.log("Error: " + textStatus);
+              $("#status").html(
+                '<div style="text-align:left; color: #70543e; font-weight:700;"><i class="fa fa-times-circle"></i> Terjadi kesalahan koneksi ke server!</div>',
+              );
+            },
+          });
+        });
+      });
+    </script>
+  </body>
+</html>
